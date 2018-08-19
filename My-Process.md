@@ -4,11 +4,11 @@ My process started with the creation of a wireframe representation of the layout
 
 ![wireframe overlay](./Assets/wireframe-overlay.png)
 
-Once I am satisfied that I have a reasonable representation of the layout, I remove the underlying mock-up…
+Once I'm satisfied that I have a reasonable representation of the layout, I remove the underlying mock-up…
 
 ![wireframe conversion](./Assets/desktop-wireframe.png)
 
-Now that I have removed some of the clutter, I look for patterns in the layout. I notice that most of the content is organized around a couple of common themes. Specifically, the fundamental building blocks of the page are elements containing a single graphic component (i.e., image or video) combined with text. The elements of these "containers" are arranged either vertically or horizontally. In other words, the graphic element is either above the text, or to the left of the text. Finally, the containers are distinguished by their relative sizes. There are large and small versions of each.
+Now that I have removed some of the clutter, I look for patterns in the layout. I notice that most of the content is organized around a couple of common themes. Specifically, the fundamental building blocks of the page are characterized by a cluster of elements composed of a single graphical component (i.e., image or video) combined with text. The elements of these clusters are arranged either vertically or horizontally. In other words, the graphic element is either above the text or to the left of the text. Finally, the containers are distinguished by their relative sizes. There are large and small versions of each.
 
 In the next step I assign a different color to each unique pattern. Although not essential, adding color  helps distinguish the patterns in the layout. I have an additional use for the colors, which I'll explain later.
 
@@ -16,22 +16,23 @@ In the next step I assign a different color to each unique pattern. Although not
 
 To the wireframe above, I have added color to reveal the unique patterns concealed in the layout. By my count, the diagram contains nine different colors – including black and gray. I used gray to indicate the position of images or videos in the layout. The color black serves primarily as a filler, but also provides a graphical representation of the margins between elements.
 
-From the wireframe below, I have removed the gray color used to mark the position of the graphical elements.
+In addition to the colors, there are areas in the diagram to which I added labels. For example, the word "*Image*" indicates an area in the layout that would contain an image. The word "*Text*" indicates an area that would contain text. I did not label every area that would contain text. So, the absence of a *Text* label does not necessarily mean the absence of content. On this occasion, I simply got tired of typing.
+
+From the wireframe below, I have removed the gray color used to mark the positions of the graphical elements.
 
 ![Color wireframe II](./Assets/desktop-color-wireframe-2.png)
 
-By removing the gray areas, my objective is to simplify the diagram and make its patterns that much easier to see.
+By removing the gray areas, my objective is to simplify the diagram and make its patterns easier to see. The remaining colors identify objects in the layout that have similar attributes. In this context, the term "object" refers to a group of individual components combined to form a single element. By identifying the objects with similar attributes, I'll be able to reduce the amount of CSS I'll have to write. That's because elements that are identical can share CSS rules. So, as long as multiple elements are identical, I can style all of them with a single set of rules. According to my diagram, there are two sets of objects with identical attributes. Looking at the list below, there are five purple objects and six blue objects.
 
-My next step is to count the total number of unique objects in the layout. To do so, all I need to do is count the number of unique colors. Not including black, there are seven unique colors in the layout; therefore, seven unique objects.
+- 1 yellow object
+- 1 orange object
+- 1 red object
+- 5 purple objects
+- 6 blue objects
+- 1 blue-green object
+- 1 green object
 
-
-- 1 yellow object.
-- 1 orange object.
-- 1 red object.
-- 5 purple objects.
-- 6 blue objects.
-- 1 blue-green object.
-- 1 green object.
+ Although there is a total of 16 elements, there are only 7 that are unique. Consequently, it will take only seven sets of rules to define all 16 elements! By my calculations, that reduces the level of effort required by over 50%! Okay, perhaps my math isn't perfect, but I think you get the idea.
 
 ![Color wireframe II](./Assets/desktop-color-wireframe-3.png)
 
