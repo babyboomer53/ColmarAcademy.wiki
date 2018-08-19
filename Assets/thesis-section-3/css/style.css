@@ -1,0 +1,77 @@
+* {
+  border: 1px solid black;
+}
+
+.flex-container {
+    display: flex;
+    width: 960px;
+    margin: 0 auto;
+    align-items: center;
+  background-color: Beige;
+  font-family: Helvetica, Arial;
+  color: gray;
+}
+
+#thesis {
+  flex-wrap: wrap; /* this was the fix! */
+  padding-top: 0;
+  align-items: start;
+  color: Gray;
+  background-color: beige;
+  Padding-left: 1.5em;
+}
+
+#thesis h1:first-child {
+font-size: 2.5em;
+  text-align: center;
+  width: 100%;
+}
+
+.video-container {
+  width: 57%;
+  font-family: Helvetica, Arial;
+  color: Gray;
+  Background-color: Beige;
+}
+
+.video-container video {
+  width: 100%;
+  height: auto;
+}
+
+.video-container p:nth-child(2) {
+  font-size: 2em;
+  Font-weight: 700;
+}
+
+.vertical-tile-large p:nth-child(3) {
+  font-family: Helvetica, Arial;
+  Color: Inherit;
+  font-size: 1em;Pick save
+}
+
+.vertical-tile-large p:nth-child(3) {
+  font-family: Helvetica, Arial;
+  Color: Inherit;
+  font-size: 1em;
+  margin-top: 48px;
+}
+
+  #tile-container {
+    display: inline-flex;
+    overflow: hidden;
+    flex-direction: column;
+    width: 40%;
+    margin-left: 1.5em;
+  }
+  
+  .horizontal-tile-small {
+    padding: 1em;
+    width: 100%;
+  }
+  
+  .horizontal-tile-small img {
+    Width: 35%;
+    Height: auto;
+    float: left;
+}

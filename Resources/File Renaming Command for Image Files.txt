@@ -1,0 +1,1 @@
+for file in `find * -prune -print`; do mv $file `echo $file | tr '[:upper:]' '[:lower:]'`; done
