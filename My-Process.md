@@ -48,7 +48,7 @@ In this final step I've added a second chart to the page. For every element in t
 
 The HTML describing an element in the chart on the left will be contained in a box of the same color in the chart on the right. The color coding makes it easier to locate an element's corresponding HTML code.
 
-The HTML and CSS code developed during the initial phases of this process are by no means definitive. Quite the contrary. Instead, it is expected to evolve. By the end of a project, it's not unusual to find code that is almost unrecognizable compared to its original manifestation.
+The HTML and CSS code developed during the initial phases of this process are by no means definitive. Quite the contrary. Instead, it is expected to evolve. By the end of a project it's not unusual to find code that is almost unrecognizable compared to its original manifestation.
 
 The following is the code eventually developed for the purple elements:
 
