@@ -10,6 +10,8 @@ Once I'm satisfied that I have a reasonable representation of the layout, I remo
 
 Now that I have removed some of the clutter, I look for patterns in the layout. I notice that most of the content is organized around a couple of common themes. Specifically, the fundamental building blocks of the page are characterized by a cluster of elements composed of a single graphical component (i.e., image or video) combined with text. The elements of these clusters are arranged either vertically or horizontally. In other words, the graphic element is either above the text or to the left of the text. Finally, the containers are distinguished by their relative sizes. There are large and small versions of each.
 
+----------
+
 In the next step I assign a different color to each unique pattern. Although not essential, adding color  helps distinguish the patterns in the layout. I have an additional use for the colors, which I'll explain later.
 
 ![Color wireframe I](./Assets/desktop-color-wireframe-1.png)
@@ -18,11 +20,13 @@ To the wireframe above, I have added color to reveal the unique patterns conceal
 
 In addition to the colors, there are areas in the diagram to which I added labels. For example, the word "*Image*" indicates an area in the layout that would contain an image. The word "*Text*" indicates an area that would contain text. I did not label every area that would contain text. So, the absence of a *Text* label does not necessarily mean the absence of content. On this occasion, I simply got tired of typing.
 
+----------
+
 From the wireframe below, I have removed the gray color used to mark the positions of the graphical elements.
 
 ![Color wireframe II](./Assets/desktop-color-wireframe-2.png)
 
-By removing the gray areas, my objective is to simplify the diagram and make its patterns easier to see. The remaining colors identify objects in the layout that have similar attributes. In this context, the term "object" refers to a group of individual components combined to form a single element. By identifying the objects with similar attributes, I'll be able to reduce the amount of CSS I'll have to write. That's because elements that are identical can share CSS rules. So, as long as multiple elements are identical, I can style all of them with a single set of rules. According to my diagram, there are two sets of objects with identical attributes. Looking at the list below, there are five purple objects and six blue objects.
+My reason for removing the gray areas is to simplify the diagram and make its patterns easier to see. The remaining colors identify objects in the layout that have similar attributes. In this context, the term "object" refers to a group of individual components combined to form a single element. By identifying the objects with similar attributes, I'll be able to reduce the amount of CSS I'll have to write. That's because elements that are identical can share CSS rules. So, as long as multiple elements are identical, I can style all of them with a single set of rules. According to my diagram, there are two sets of objects with identical attributes. Looking at the list below, there are five elements of the purple type, and six elements of the blue type objects.
 
 - 1 yellow object
 - 1 orange object
@@ -32,7 +36,13 @@ By removing the gray areas, my objective is to simplify the diagram and make its
 - 1 blue-green object
 - 1 green object
 
- Although there is a total of 16 elements, there are only 7 that are unique. Consequently, it will take only seven sets of rules to define all 16 elements! By my calculations, that reduces the level of effort required by over 50%! Okay, perhaps my math isn't perfect, but I think you get the idea.
+ Although there is a total of 16 elements, there are only 7 that are unique. Consequently, it will take only seven sets of rules to define all 16 elements! Anyway you measure it, that's a significant reduction!
+
+----------
+
+This is where everything comes to fruition. This is when I use the information I garnered during the preceding steps to start generating a bit of HTML. The first decision I make is that, as a group, the objects in the layout will be called "tiles." Elements in which the content is arranged horizontally is a "horizontal-tile." Elements in which the content is arranged vertically is a "vertical-tile." In this case, the purple elements are examples of horizontal tiles, and the blue elements are examples of vertical tiles. Additionally, there are large and small versions of each type. So, the orange box is an example of a horizontal-tile-large, and the red box is an example of a vertical-tile-large. The blue and purple elements are small versions of their respective types.
+
+In this final step I've added a second chart to the page. For every element in the chart on the left there is a corresponding box in the column on the right. The HTML describing an element in the chart on the left will be contained in a box of the same color in the chart on the right.
 
 ![Color wireframe II](./Assets/desktop-color-wireframe-3.png)
 
