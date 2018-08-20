@@ -18,7 +18,7 @@ In the next step I assign a different color to each unique pattern. Although not
 
 To the wireframe above, I have added color to reveal the unique patterns concealed in the layout. By my count, the diagram contains nine different colors – including black and gray. I used gray to indicate the position of images or videos in the layout. The color black serves primarily as a filler, but also provides a graphical representation of the margins between elements.
 
-In addition to the colors, there are areas in the diagram to which I added labels. For example, the word "*Image*" indicates an area in the layout that would contain an image. The word "*Text*" indicates an area that would contain text. I did *not* label every area that would contain text. So, the absence of a *Text* label does not necessarily mean the absence of content. On this occasion, I simply got tired of typing.
+In addition to the colors, there are areas in the diagram to which I added labels. For example, the word "*Image*" indicates an area in the layout that would contain an image. The word "*Text*" indicates an area that would contain text. I did not label _every_ area that would contain text. So, the absence of a *Text* label does not necessarily mean the absence of content. On this occasion, I simply got tired of typing.
 
 ----------
 
