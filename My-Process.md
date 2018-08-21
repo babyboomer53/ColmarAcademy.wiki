@@ -118,7 +118,7 @@ The following is the code eventually developed for the purple elements:
     	font-size: 1rem;
     }
 
-Together, the HTML and CSS required to define a single element of the "purple" type approaches 60 lines of code! Adding another four elements of this type increases the total line count by 30 – for a total line count of around 100. To put things in perspective, without eliminating the redundant code, implementing the purple elements would have approached 300 lines.
+Together, the HTML and CSS required to define a single element of the "purple" type approaches 60 lines of code! Adding the remaining four elements of this type increases the total line count by 30 – for a total line count of around 100. To put things into perspective, without eliminating the redundant code, implementing the purple elements would have approached 300 lines.
 
 The code developed during this exercise was only a rough draft. Throughout the project it was constantly refined. But it did provide a foundation. Missing from this article is the CSS produced by this process, which is where the real gains were made.
 
