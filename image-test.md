@@ -6,6 +6,10 @@
 
 ![Countdown timer](./Assets/countdown-timer.png)
 
+![Countdown timer](./Assets/black-beige-countdown-timer.png)
+
+![Countdown timer](./Assets/beige-countdown-timer.png)
+
 ![Countdown timer](./Assets/yellow-countdown-timer.png)
 
 ![Context menu](./Assets/context-menu.png)
