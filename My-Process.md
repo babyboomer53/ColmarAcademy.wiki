@@ -119,9 +119,3 @@ The following is the code eventually developed for the purple elements:
     }
 
 Together, the HTML and CSS required to define a single element of the "purple" type approaches 60 lines of code! Adding the remaining four elements of this type increases the total line count by 30 – for a total line count of around 100. To put things into perspective, without eliminating the redundant code, implementing the purple elements would have approached 300 lines.
-
-The code developed during this exercise was only a rough draft. Throughout the project it was constantly refined. But it did provide a foundation. Missing from this article is the CSS produced by this process, which is where the real gains were made.
-
-----------
-
-Despite the title of this chapter of the Wiki, I don't mean to imply that my process is unique or even original. Heck, I'm not even sure how effective it is! Only time will tell. It's a process that's evolving. This is only the first iteration. I suspect that if I'd had time to conduct some research, It's likely I would have found information describing something similar.., or better. 
