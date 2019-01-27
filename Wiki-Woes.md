@@ -11,7 +11,7 @@ In the directory where the image files were located, I ran the following command
 
     for file in `find * -prune -print`; do mv $file `echo $file | tr '[:upper:]' '[:lower:]'`; done    
 
-The "for" loop above will take all of the file names in the local directory and transliterate any uppercase characters it finds in those names to lowercase. This command can generate a few complaints, but they can be ignored. It's usually complaining when the name of the target file is already composed of all lowercase characters; which is tantamount to replacing a file with itself. Under those circumstances, the command will lodge a complaint and move on.
+The "for" loop above will take all of the file names in the local directory and transliterate any uppercase characters it finds in those names to lowercase. This command can generate a few complaints, but they can be ignored. It's usually complaining when the name of the target file is already composed of all lowercase characters; which is tantamount to replacing a file with itself. Under those circumstances, the command will register a complaint and move on.
 
 After converting all of the file names to lowercase and making the corresponding changes to the references in the Wiki pages, I pushed those pages to GitHub. Much to my dismay, the problem was not fixed.
 
